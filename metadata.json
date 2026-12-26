@@ -1,0 +1,6 @@
+{
+  "name": "NeuralRescue - Landslide Early Warning System",
+  "description": "AI-based landslide early warning and risk monitoring platform for the North Eastern Region of India, integrating IoT sensors, ISRO SAR imagery, GAN cloud-penetration, and multilingual IVR dispatch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
